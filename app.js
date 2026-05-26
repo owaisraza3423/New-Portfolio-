@@ -1,3 +1,4 @@
+// DARK LIGHT MODE
 
 const toggle = document.getElementById("toggle");
 
@@ -7,45 +8,40 @@ toggle.addEventListener("click", () => {
 
 });
 
-/* NAVBAR SCROLL EFFECT */
 
-const header = document.querySelector("header");
+// STICKY NAVBAR EFFECT
 
 window.addEventListener("scroll", () => {
 
-  if(window.scrollY > 50){
+  const header = document.querySelector("header");
 
-    header.classList.add("sticky");
-
-  }
-
-  else{
-
-    header.classList.remove("sticky");
-
-  }
+  header.classList.toggle("sticky", window.scrollY > 50);
 
 });
 
 
+// TYPING EFFECT
 
-  var typed = new Typed('#element', {
+var typed = new Typed('#element', {
 
-    strings: [
+  strings: [
 
-      'Frontend Developer',
-      'Web Designer',
-      'Graphic Designer'
+    'Frontend Web Developer',
 
-    ],
+    'JavaScript Developer',
 
-    typeSpeed: 70,
+    'React Learner',
 
-    backSpeed: 40,
+    'Shopify Theme Developer'
 
-    backDelay: 1500,
+  ],
 
-    loop: true
+  typeSpeed: 70,
 
-  });
+  backSpeed: 50,
 
+  backDelay: 1500,
+
+  loop: true
+
+});
